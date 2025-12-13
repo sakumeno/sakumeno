@@ -1,4 +1,3 @@
-![](https://files.catbox.moe/e3ryul.jpg)
-               　︶ 
-                [𝓜ain](https://github.com/kyuumeno) ♡ [𝓡entry](https://rentry.co/sakumeno) ♡ [𝓢traw](https://kyuumeno.straw.page) ♡ [𝓐
-                tabook](https://kyuumeno.atabook.org)
+<p align="center"> <img src="https://github.com/user-attachments/assets/a57555fa-efe0-4933-9e39-15f9eabb5df0" /></p>
+
+
